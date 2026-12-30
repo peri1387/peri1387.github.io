@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Periklis Andrianos — Data Analyst Portfolio</title>
-  <meta name="description" content="Portfolio of Periklis Andrianos — Aspiring Data Analyst with expertise in Python, SQL, and Excel. Based in Salamina, Athens, Greece." />
-  <meta property="og:title" content="Periklis Andrianos — Data Analyst" />
-  <meta property="og:description" content="Transforming data into actionable business insights." />
+  <title>Periklis Andrianos — Business Intelligence Analyst</title>
+  <meta name="description" content="Portfolio of Periklis Andrianos — Business Intelligence Analyst working with SQL (Amazon Redshift), Python and Tableau. Based in Athens, Greece." />
+  <meta property="og:title" content="Periklis Andrianos — Business Intelligence Analyst" />
+  <meta property="og:description" content="Turning complex datasets into clear, reliable reporting and actionable operational insights." />
   <meta property="og:type" content="website" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -18,7 +18,7 @@
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Periklis Andrianos",
-    "jobTitle": "Business Intelligence Intern",
+    "jobTitle": "Business Intelligence Analyst",
     "url": "https://peri1387.github.io/",
     "image": "https://peri1387.github.io/images/avatar.jpg",
     "email": "mailto:periandrianos@gmail.com",
@@ -28,11 +28,17 @@
       "addressRegion": "Attica",
       "addressCountry": "Greece"
     },
-    "alumniOf": {
-      "@type": "CollegeOrUniversity",
-      "name": "University of Crete"
-    },
-    "knowsAbout": ["Data Analysis", "SQL", "Python", "Power BI", "Tableau", "Business Intelligence"],
+    "alumniOf": [
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "University of Crete"
+      },
+      {
+        "@type": "Organization",
+        "name": "SAEK AKMI Piraeus"
+      }
+    ],
+    "knowsAbout": ["Business Intelligence", "SQL", "Amazon Redshift", "Python", "Tableau", "Power BI", "Data QA"],
     "sameAs": [
       "https://github.com/peri1387",
       "https://www.linkedin.com/in/periklis-andrianos",
@@ -395,11 +401,6 @@
       transition: transform 0.4s;
     }
     .project-card:hover .project-img img { transform: scale(1.04); }
-    .project-img-placeholder {
-      width:100%; height:100%;
-      display:flex; align-items:center; justify-content:center;
-      font-size: 2.5rem; color: var(--muted);
-    }
     .wip-tag {
       position: absolute; top: 10px; right: 10px;
       font-family: var(--font-mono); font-size: 0.65rem;
@@ -455,22 +456,13 @@
       margin-bottom: 0.9rem;
     }
     @media (max-width: 680px) {
-      .project-card.featured-wide {
-        flex-direction: column;
-      }
-      .project-card.featured-wide .project-img {
-        width: 100%;
-        height: 170px;
-      }
+      .project-card.featured-wide { flex-direction: column; }
+      .project-card.featured-wide .project-img { width: 100%; height: 170px; }
     }
 
     /* ── CONTACT ─────────────────────────────────────────── */
     #contact { background: var(--bg); }
-    .contact-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 3rem;
-    }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
     .contact-info { display: flex; flex-direction: column; gap: 1.2rem; }
     .contact-item {
       display: flex; align-items: center; gap: 1rem;
@@ -501,7 +493,6 @@
     .gh { color: #e6edf3; }
     .li { color: #0a66c2; }
     .kg { color: #20beff; }
-    .em { color: var(--accent); }
 
     /* ── FOOTER ──────────────────────────────────────────── */
     footer {
@@ -552,533 +543,492 @@
 </head>
 <body>
 
-  <!-- ========================================== -->
-    <!-- -- NAV --                          -->
-    <!-- ========================================== -->
+  <!-- NAV -->
+  <nav>
+    <div class="nav-logo">PA<span style="color:var(--muted)">.</span>portfolio</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <i class="fa fa-bars"></i>
+    </button>
+  </nav>
 
-<nav>
-  <div class="nav-logo">PA<span style="color:var(--muted)">.</span>portfolio</div>
-  <ul class="nav-links" id="navLinks">
-    <li><a href="#about">About</a></li>
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#projects">Projects</a></li>
-    <li><a href="#research">Research</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
-  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
-    <i class="fa fa-bars"></i>
-  </button>
-</nav>
-
-  <!-- ========================================== -->
-    <!-- -- HERO --                          -->
-    <!-- ========================================== -->
-
-<div class="hero" id="top">
-  <div class="hero-glow"></div>
-  <div class="hero-glow2"></div>
-  <div class="hero-inner">
-    <div class="hero-content">
-      <p class="hero-label">// Data_Analytics_Portfolio</p>
-      <h1>Periklis<br /><em>Andrianos</em></h1>
-      <div class="hero-roles">
-        <span class="role-badge accent">Business Intelligence Intern<br>
-          <!-- <span style="color: #49bf9d; font-size: 0.8em;">@ Dialectica</span> -->
-        </span>
-        <span class="role-badge">Retail Gaming Expert</span>
-        <span class="role-badge">Software technician</span>
+  <!-- HERO -->
+  <div class="hero" id="top">
+    <div class="hero-glow"></div>
+    <div class="hero-glow2"></div>
+    <div class="hero-inner">
+      <div class="hero-content">
+        <p class="hero-label">// BI_&_Analytics_Portfolio</p>
+        <h1>Periklis<br /><em>Andrianos</em></h1>
+        <div class="hero-roles">
+          <span class="role-badge accent">Business Intelligence Analyst</span>
+          <span class="role-badge">Applied Mathematics BSc</span>
+          <span class="role-badge">Software Applications</span>
+        </div>
+        <p class="hero-bio">
+          <strong>Business Intelligence Analyst</strong> with a BSc in Applied Mathematics and over a decade of commercial and operational management experience.
+          Skilled in <strong>SQL (Amazon Redshift), Python and Tableau</strong> for building KPIs, QA checks and stakeholder dashboards.
+        </p>
+        <div class="hero-cta">
+          <a href="documents/Periklis_Andrianos_CV.pdf" download class="btn btn-primary">
+            <i class="fa fa-download"></i> Download CV
+          </a>
+          <a href="#projects" class="btn btn-outline">View Projects →</a>
+          <a href="https://github.com/peri1387" class="btn btn-outline" target="_blank" rel="noopener noreferrer">GitHub →</a>
+        </div>
       </div>
-      <p class="hero-bio">
-        <strong>Applied Mathematics foundation meets business intuition.</strong> 
-        Turning raw data into actionable insights using SQL, Tableau and Python. 
-        Focused on data storytelling, business impact, and real-world analytics projects.
-      </p>
-      <div class="hero-cta">
-        <a href="documents/Periklis_Andrianos_CV.pdf" download class="btn btn-primary">
-          <i class="fa fa-download"></i> Download_CV ↓
-        </a>
-        <a href="#projects" class="btn btn-outline">View_Projects →</a>
-        <a href="https://github.com/peri1387" class="btn btn-outline" target="_blank">View_GitHub →</a>
-      </div>
-    </div>
-    <div class="hero-avatar">
-      <div class="avatar-frame">
-        <img src="images/avatar.jpg" alt="Periklis Andrianos"
-             loading="eager"
-             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-        <div class="avatar-placeholder" style="display:none">PA</div>
+      <div class="hero-avatar">
+        <div class="avatar-frame">
+          <img src="images/avatar.jpg" alt="Periklis Andrianos"
+               loading="eager"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="avatar-placeholder" style="display:none">PA</div>
+        </div>
       </div>
     </div>
   </div>
-</div>
 
-  <!-- ========================================== -->
-    <!-- -- STATS --                           -->
-    <!-- ========================================== -->
+  <!-- STATS -->
+  <div class="stats reveal">
+    <div class="stat">
+      <div class="stat-num">12+</div>
+      <div class="stat-label">Years in Operations</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">7</div>
+      <div class="stat-label">Projects &amp; Thesis</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">BSc</div>
+      <div class="stat-label">Applied Mathematics</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">SAEK</div>
+      <div class="stat-label">Software Diploma</div>
+    </div>
+  </div>
 
-<div class="stats reveal">
-  <div class="stat">
-    <div class="stat-num">12+</div>
-    <div class="stat-label">years in Retail Experience</div>
-  </div>
-  <div class="stat">
-    <div class="stat-num">6+1</div>
-    <div class="stat-label">Projects</div>
-  </div>
-  <div class="stat">
-    <div class="stat-num">BSc</div>
-    <div class="stat-label">Applied Mathematics</div>
-  </div>
-  <div class="stat">
-    <div class="stat-num">IT</div>
-    <div class="stat-label">Professional Diploma</div>
-  </div>
-</div>
-
-  <!-- ========================================== -->
-    <!-- -- ABOUT --                           -->
-    <!-- ========================================== -->
-
-<section id="about">
-  <div class="section-inner">
-    <div class="about-grid">
-      <div class="about-text reveal">
-        <p class="section-label" style="color: var(--accent);">// About_Me</p>
-        <h2 class="section-title">From numbers<br />to <em>insights</em></h2>
-        <p>I am a <strong>Business Intelligence Intern</strong> and a Junior Data Analyst with a solid foundation in Applied Mathematics 
-            and practical expertise in SQL, Python, and Power BI. I combine analytical rigor with business experience gained through years in the retail gaming industry.</p>
-        <p>Currently pursuing a professional diploma as a <strong>Software Technician</strong> to bridge the gap between data analysis and technical implementation, enabling me to not just find insights, but build the pipelines and tools around them.</p>
-        <p>My entrepreneurial background means I always think about what the <strong>business impact</strong> actually is and not just what the data says but what to do about it.</p>
-      </div>
-      <div class="reveal">
-        <div class="timeline">
-          <div class="tl-item">
-            <div class="tl-dot-col">
-              <div class="tl-dot"></div>
-              <div class="tl-line"></div>
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="section-inner">
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p class="section-label">// About_Me</p>
+          <h2 class="section-title">From numbers<br />to <em>insights</em></h2>
+          <p>I am a <strong>Business Intelligence Analyst</strong> with a BSc in Applied Mathematics and over a decade of commercial and operational management experience. My day-to-day work centers on SQL (Amazon Redshift), Python, and Tableau for KPI tracking, data QA, and stakeholder reporting.</p>
+          <p>Completed a vocational diploma in <strong>Software Applications</strong> at SAEK AKMI Piraeus, strengthening my foundations in Python, relational databases, and Git workflows alongside BI reporting.</p>
+          <p>Years of retail management and mathematics instruction shape how I communicate: clear definitions, reliable numbers, and practical next steps.</p>
+        </div>
+        <div class="reveal">
+          <div class="timeline">
+            <div class="tl-item">
+              <div class="tl-dot-col">
+                <div class="tl-dot"></div>
+                <div class="tl-line"></div>
+              </div>
+              <div>
+                <div class="tl-date">2026 - present</div>
+                <div class="tl-role">Business Intelligence Analyst | Dialectica</div>
+                <div class="tl-place">Piraeus, Attica</div>
+              </div>
             </div>
-            <div>
-              <div class="tl-date">Present</div>
-              <div class="tl-role">Business Intelligence Intern | Dialectica</div>
-              <div class="tl-place">Piraeus, Attica</div>
+            <div class="tl-item">
+              <div class="tl-dot-col">
+                <div class="tl-dot" style="background:var(--yellow)"></div>
+                <div class="tl-line"></div>
+              </div>
+              <div>
+                <div class="tl-date">2024 - 2026</div>
+                <div class="tl-role">Vocational Diploma in Software Applications</div>
+                <div class="tl-place">SAEK AKMI — Piraeus</div>
+              </div>
             </div>
-          </div>
-          <div class="tl-item">
-            <div class="tl-dot-col">
-              <div class="tl-dot" style="background:var(--yellow)"></div>
-              <div class="tl-line"></div>
+            <div class="tl-item">
+              <div class="tl-dot-col">
+                <div class="tl-dot" style="background:var(--blue)"></div>
+                <div class="tl-line"></div>
+              </div>
+              <div>
+                <div class="tl-date">2013 - 2025</div>
+                <div class="tl-role">Retail Manager | OPAP Allwyn</div>
+                <div class="tl-place">Salamina, Attica</div>
+              </div>
             </div>
-            <div>
-              <div class="tl-date">2024-2026</div>
-              <div class="tl-role">Software Engineering Student</div>
-              <div class="tl-place">Vocational Training Center — Piraeus</div>
+            <div class="tl-item">
+              <div class="tl-dot-col">
+                <div class="tl-dot" style="background:var(--blue)"></div>
+                <div class="tl-line"></div>
+              </div>
+              <div>
+                <div class="tl-date">2012 - 2021</div>
+                <div class="tl-role">Mathematics Instructor | Spoudastirio M.E.</div>
+                <div class="tl-place">Salamina, Attica</div>
+              </div>
             </div>
-          </div>
-          <div class="tl-item">
-            <div class="tl-dot-col">
-              <div class="tl-dot" style="background:var(--blue)"></div>
-              <div class="tl-line"></div>
-            </div>
-            <div>
-              <div class="tl-date">2012-2026</div>
-              <div class="tl-role">Math Tutor | Self-employed</div>
-              <div class="tl-place">Salamina, Attica</div>
-            </div>
-          </div>
-          <div class="tl-item">
-            <div class="tl-dot-col">
-              <div class="tl-dot" style="background:var(--blue)"></div>
-              <div class="tl-line"></div>
-            </div>
-            <div>
-              <div class="tl-date">2013-2025</div>
-              <div class="tl-role">Business Manager | Allwyn Agency</div>
-              <div class="tl-place">Salamina, Attica</div>
-            </div>
-          </div>
-                    <div class="tl-item">
-            <div class="tl-dot-col">
-              <div class="tl-dot" style="background:var(--blue)"></div>
-              <div class="tl-line"></div>
-            </div>
-            <div>
-              <div class="tl-date">2012-2021</div>
-              <div class="tl-role">Math Teacher | SPOUDASTIRIO M.E.</div>
-              <div class="tl-place">Salamina, Attica</div>
-            </div>
-          </div>
-          <div class="tl-item">
-            <div class="tl-dot-col">
-              <div class="tl-dot" style="background:var(--yellow)"></div>
-            </div>
-            <div>
-              <div class="tl-date">2005-2012</div>
-              <div class="tl-role">Applied Mathematics</div>
-              <div class="tl-place">University of Crete — Greece</div>
+            <div class="tl-item">
+              <div class="tl-dot-col">
+                <div class="tl-dot" style="background:var(--yellow)"></div>
+              </div>
+              <div>
+                <div class="tl-date">2005 - 2012</div>
+                <div class="tl-role">BSc in Applied Mathematics</div>
+                <div class="tl-place">University of Crete — Greece</div>
+              </div>
             </div>
           </div>
         </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-  <!-- ========================================== -->
-    <!-- -- SKILLS --                          -->
-    <!-- ========================================== -->
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="section-inner">
+      <p class="section-label reveal">// Toolkit</p>
+      <h2 class="section-title reveal">Skills, tools &amp; certifications</h2>
+      <p class="section-sub reveal">The stack and practices I use for querying, QA, and stakeholder reporting.</p>
+      <div class="skills-cols">
 
-<section id="skills">
-  <div class="section-inner">
-    <p class="section-label reveal">// Toolkit</p>
-    <h2 class="section-title reveal">Skills, tools &amp; certifications</h2>
-    <p class="section-sub reveal">The technologies and methodologies I use to turn raw data into business value.</p>
-    <div class="skills-cols">
-
-      <div class="skill-group reveal">
-        <div class="skill-group-title">Tools</div>
-        <div class="skill-bar">
-          <div class="skill-bar-top"><span class="skill-name-text"><i class="fa-solid fa-code"></i>  Python</span><span class="skill-pct">75%</span></div>
-          <div class="bar-track"><div class="bar-fill" style="--w:0.75"></div></div>
-        </div>
-        <div class="skill-bar">
-          <div class="skill-bar-top"><span class="skill-name-text"><i class="fa-solid fa-database"></i>  SQL (Postgre)</span><span class="skill-pct">80%</span></div>
-          <div class="bar-track"><div class="bar-fill" style="--w:0.80"></div></div>
-        </div>
-        <div class="skill-bar">
-          <div class="skill-bar-top"><span class="skill-name-text"><i class="fa-solid fa-chart-line"></i>  Power BI</span><span class="skill-pct">65%</span></div>
-          <div class="bar-track"><div class="bar-fill" style="--w:0.65"></div></div>
-        </div>
-        <div class="skill-bar">
-          <div class="skill-bar-top"><span class="skill-name-text"><i class="fa-solid fa-table"></i>  MS Excel</span><span class="skill-pct">85%</span></div>
-          <div class="bar-track"><div class="bar-fill" style="--w:0.85"></div></div>
-        </div>
-        <div class="skill-bar">
-          <div class="skill-bar-top"><span class="skill-name-text"><i class="fa-solid fa-chart-line"></i>  Tableau</span><span class="skill-pct">60%</span></div>
-          <div class="bar-track"><div class="bar-fill" style="--w:0.60"></div></div>
-        </div>
-      </div>
-
-      <div class="skill-group reveal">
-        <div class="skill-group-title">Skills</div>
-        <div class="skill-bar">
-          <div class="skill-bar-top"><span class="skill-name-text">Pandas / NumPy</span><span class="skill-pct">80%</span></div>
-          <div class="bar-track"><div class="bar-fill blue" style="--w:0.80"></div></div>
-        </div>
-        <div class="skill-bar">
-          <div class="skill-bar-top"><span class="skill-name-text">Joins / CTEs / Views</span><span class="skill-pct">70%</span></div>
-          <div class="bar-track"><div class="bar-fill blue" style="--w:0.70"></div></div>
-        </div>
-        <div class="skill-bar">
-          <div class="skill-bar-top"><span class="skill-name-text">Matplotlib / Seaborn</span><span class="skill-pct">65%</span></div>
-          <div class="bar-track"><div class="bar-fill blue" style="--w:0.65"></div></div>
-        </div>
-        <div class="skill-bar">
-          <div class="skill-bar-top"><span class="skill-name-text">Pivot Tables / Charts / Dashboards</span><span class="skill-pct">90%</span></div>
-          <div class="bar-track"><div class="bar-fill blue" style="--w:0.90"></div></div>
-        </div>
-        <div class="skill-bar">
-          <div class="skill-bar-top"><span class="skill-name-text">Business Intelligence</span><span class="skill-pct">80%</span></div>
-          <div class="bar-track"><div class="bar-fill blue" style="--w:0.80"></div></div>
-        </div>
-      </div>
-
-      <div class="skill-group reveal">
-        <div class="skill-group-title">Certifications</div>
-        <div class="cert-badges">
-          <div class="cert-badge">
-            <i class="fa fa-award cert-icon"></i>
-            <div class="cert-text">
-              <strong>IBM Data Analyst Professional Certificate</strong>
-              Coursera / <a href="https://www.coursera.org/account/accomplishments/professional-cert/3Z5K9Z6LZ8QG" target="_blank" rel="noopener">View Credential</a>
-            </div>
+        <div class="skill-group reveal">
+          <div class="skill-group-title">Tools</div>
+          <div class="skill-bar">
+            <div class="skill-bar-top"><span class="skill-name-text"><i class="fa-solid fa-database"></i> SQL (Redshift / MySQL)</span><span class="skill-pct">Daily</span></div>
+            <div class="bar-track"><div class="bar-fill" style="--w:0.85"></div></div>
           </div>
-          <div class="cert-badge">
-            <i class="fab fa-python cert-icon"></i>
-            <div class="cert-text">
-              <strong>PCEP | Certified Entry-Level Python Programmer</strong>
-              Python Institute / <a href="https://www.credly.com/badges/d0e77287-54ad-4b08-86a8-f8376eb6d027/public_url" target="_blank" rel="noopener">View Credential</a>
-            </div>
+          <div class="skill-bar">
+            <div class="skill-bar-top"><span class="skill-name-text"><i class="fa-solid fa-chart-line"></i> Tableau</span><span class="skill-pct">Daily</span></div>
+            <div class="bar-track"><div class="bar-fill" style="--w:0.75"></div></div>
           </div>
-          <div class="cert-badge">
-            <i class="fa fa-book cert-icon"></i>
-            <div class="cert-text">
-              <strong>SQL Intermediate</strong>
-              HackerRank / <a href="https://www.hackerrank.com/certificates/4893d2f2cf7d" target="_blank" rel="noopener">View Credential</a>
+          <div class="skill-bar">
+            <div class="skill-bar-top"><span class="skill-name-text"><i class="fa-solid fa-code"></i> Python</span><span class="skill-pct">Core</span></div>
+            <div class="bar-track"><div class="bar-fill" style="--w:0.75"></div></div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-bar-top"><span class="skill-name-text"><i class="fa-solid fa-table"></i> MS Excel</span><span class="skill-pct">Strong</span></div>
+            <div class="bar-track"><div class="bar-fill" style="--w:0.85"></div></div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-bar-top"><span class="skill-name-text"><i class="fa-solid fa-chart-line"></i> Power BI</span><span class="skill-pct">Project</span></div>
+            <div class="bar-track"><div class="bar-fill" style="--w:0.65"></div></div>
+          </div>
+        </div>
+
+        <div class="skill-group reveal">
+          <div class="skill-group-title">Analytics &amp; Data</div>
+          <div class="skill-bar">
+            <div class="skill-bar-top"><span class="skill-name-text">Joins / CTEs / Views</span><span class="skill-pct">Core</span></div>
+            <div class="bar-track"><div class="bar-fill blue" style="--w:0.80"></div></div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-bar-top"><span class="skill-name-text">Data QA &amp; Validation</span><span class="skill-pct">Core</span></div>
+            <div class="bar-track"><div class="bar-fill blue" style="--w:0.85"></div></div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-bar-top"><span class="skill-name-text">Pandas / NumPy</span><span class="skill-pct">Core</span></div>
+            <div class="bar-track"><div class="bar-fill blue" style="--w:0.75"></div></div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-bar-top"><span class="skill-name-text">KPI &amp; Dashboard Design</span><span class="skill-pct">Core</span></div>
+            <div class="bar-track"><div class="bar-fill blue" style="--w:0.80"></div></div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-bar-top"><span class="skill-name-text">Git Workflows</span><span class="skill-pct">Familiar</span></div>
+            <div class="bar-track"><div class="bar-fill blue" style="--w:0.65"></div></div>
+          </div>
+        </div>
+
+        <div class="skill-group reveal">
+          <div class="skill-group-title">Certifications</div>
+          <div class="cert-badges">
+            <div class="cert-badge">
+              <i class="fa fa-award cert-icon"></i>
+              <div class="cert-text">
+                <strong>IBM Data Analyst Professional Certificate</strong>
+                Coursera / <a href="https://www.coursera.org/account/accomplishments/professional-cert/3Z5K9Z6LZ8QG" target="_blank" rel="noopener noreferrer">View Credential</a>
+              </div>
+            </div>
+            <div class="cert-badge">
+              <i class="fab fa-python cert-icon"></i>
+              <div class="cert-text">
+                <strong>PCEP — Certified Entry-Level Python Programmer</strong>
+                Python Institute / <a href="https://www.credly.com/badges/d0e77287-54ad-4b08-86a8-f8376eb6d027/public_url" target="_blank" rel="noopener noreferrer">View Credential</a>
+              </div>
+            </div>
+            <div class="cert-badge">
+              <i class="fa fa-book cert-icon"></i>
+              <div class="cert-text">
+                <strong>SQL Intermediate</strong>
+                HackerRank / <a href="https://www.hackerrank.com/certificates/4893d2f2cf7d" target="_blank" rel="noopener noreferrer">View Credential</a>
+              </div>
             </div>
           </div>
         </div>
-      </div>
 
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 
-  <!-- ========================================== -->
-    <!-- PROJECTS SECTION                           -->
-    <!-- ========================================== -->
-<section id="projects">
-  <div class="section-inner">
-    <p class="section-label reveal">// My_Work</p>
-    <h2 class="section-title reveal">Featured Projects</h2>
-    <p class="section-sub reveal">End-to-end data projects from analysis to visualization — all available on GitHub.</p>
-    <div class="projects-grid">
+  <!-- PROJECTS SECTION -->
+  <section id="projects">
+    <div class="section-inner">
+      <p class="section-label reveal">// My_Work</p>
+      <h2 class="section-title reveal">Featured Projects</h2>
+      <p class="section-sub reveal">Selected analytics, SQL modeling, and software projects — available on GitHub.</p>
+      <div class="projects-grid">
 
-      <!-- 1 -->
-      <div class="project-card reveal">
-        <div class="project-img">
-          <img src="images/thumbs/opap_store_analysis.jpeg" alt="OPAP Store Analysis" loading="lazy" />
-        </div>
-        <div class="project-body">
-          <p class="project-type">Excel · Python · Power BI</p>
-          <h3 class="project-title">Betting Store Analysis & Insights</h3>
-          <p class="project-desc">Combining 12 years of experience as an OPAP agency owner I extract real data and created an end-to-end pipeline that answers critical business questions. Led an EDA to evaluate a 2.62% decline in commission rates over five years.</p>
-          <div class="project-tags">
-            <span class="ptag">Pandas</span>
-            <span class="ptag">Matplotlib</span>
-            <span class="ptag">DAX</span>
+        <!-- 1 -->
+        <div class="project-card reveal">
+          <div class="project-img">
+            <img src="images/thumbs/opap_store_analysis.jpeg" alt="OPAP Store Analysis" loading="lazy" />
           </div>
-          <a href="https://github.com/peri1387/Betting-Store-Analysis-Insights">
-            <i class="fab fa-github"></i> View on GitHub →
-          </a>
-        </div>
-      </div>
-
-      <!-- 2 -->
-      <div class="project-card reveal">
-        <div class="project-img">
-          <img src="images/thumbs/sql.jpg" alt="SQL E-commerce Analysis" loading="lazy" />
-        </div>
-        <div class="project-body">
-          <p class="project-type">SQL · Data Engineering</p>
-          <h3 class="project-title">E-commerce RDB for Stakeholders</h3>
-          <p class="project-desc">Designed a RDB using MySQL to ETL synthetic data, using JOINS, CTEs and VIEWS to support business reporting and decision-making for 5 different stakeholder roles.</p>
-          <div class="project-tags">
-            <span class="ptag">MySQL</span>
-            <span class="ptag">CTEs</span>
-            <span class="ptag">Views</span>
-          </div>
-          <a href="https://github.com/peri1387/sql-ecommerce-analysis" target="_blank" rel="noopener" class="project-link">
-            <i class="fab fa-github"></i> View on GitHub →
-          </a>
-        </div>
-      </div>
-
-      <!-- 3 -->
-      <div class="project-card wip reveal">
-        <div class="project-img">
-          <img src="images/thumbs/csharp.jpg" alt="CSV to SQL Importer" loading="lazy" />
-        </div>
-        <div class="project-body">
-          <p class="project-type">C# · .NET 8 Console App</p>
-          <h3 class="project-title">High-Performance C# ETL Data Importer</h3>
-          <p class="project-desc">A lightweight, production-ready ETL utility built in C# utilizing .NET 8. Automated process of importing large-scale datasets from flat CSV files into a structured MSS database using high-performance streaming techniques.</p>
-          <div class="project-tags">
-            <span class="ptag">SqlBulkCopy</span>
-            <span class="ptag">TRUNCate TABLE</span>
-            <span class="ptag">CsvHelper</span>
-          </div>
-          <a href="https://github.com/peri1387/CsvToSqlImporter" target="_blank" rel="noopener" class="project-link">
-            <i class="fab fa-github"></i> View on GitHub →
-          </a>
-        </div>
-      </div>
-
-      <!-- 4 -->
-      <div class="project-card reveal">
-        <div class="project-img">
-          <img src="images/thumbs/stock_market.jpg" alt="Python Stock Market Simulator" loading="lazy" />
-        </div>
-        <div class="project-body">
-          <p class="project-type">Python · Data · Visualization</p>
-          <h3 class="project-title">Stock Market Simulator</h3>
-          <p class="project-desc">A Stock Market Simulator with a custom GUI and live portfolio monitoring. Inspired by and expanded from advanced logic concepts during Stanford's Code in Place program.</p>
-          <div class="project-tags">
-            <span class="ptag">Data Logging</span>
-            <span class="ptag">Tkinter</span>
-            <span class="ptag">Matplotlib</span>
-          </div>
-          <a href="https://github.com/peri1387/stock-market-simulator" target="_blank" rel="noopener" class="project-link">
-            <i class="fab fa-github"></i> View on GitHub →
-          </a>
-        </div>
-      </div>
-
-      <!-- 5 -->
-      <div class="project-card reveal">
-        <div class="project-img">
-          <img src="images/thumbs/excel.webp" alt="Excel E-Commerce Dashboard" loading="lazy" />
-        </div>
-        <div class="project-body">
-          <p class="project-type">MS Excel · EDA · Dashboard</p>
-          <h3 class="project-title">E-Commerce Dashboard</h3>
-          <p class="project-desc">Interactive Excel dashboard with pivot tables, dynamic charts, and slicers to explore e-commerce KPIs at a glance.</p>
-          <div class="project-tags">
-            <span class="ptag">Excel</span>
-            <span class="ptag">Pivot Tables</span>
-            <span class="ptag">Slicers</span>
-          </div>
-          <a href="https://github.com/peri1387/ecommerce-analysis-excel" target="_blank" rel="noopener" class="project-link">
-            <i class="fab fa-github"></i> View on GitHub →
-          </a>
-        </div>
-      </div>
-
-      <!-- 6  -->
-      <div class="project-card reveal">
-        <div class="project-img">
-          <img src="images/thumbs/r.jpg" alt="R Project" loading="lazy" />
-          <!-- <span class="wip-tag">In Progress</span> -->
-        </div>
-        <div class="project-body">
-          <p class="project-type">R · Analytics</p>
-          <h3 class="project-title">Sales Data Analysis in R</h3>
-          <p class="project-desc">This project analyzes sales data for 3 products over time. The goal is to clean the dataset, handle missing values, and extract key business insights using R.</p>
-          <div class="project-tags">
-            <span class="ptag">R</span>
-            <span class="ptag">dplyr</span>
-            <span class="ptag">ggplot2</span>
-          </div>
-          <a href="https://github.com/peri1387/sales-data-analysis-r" target="_blank" rel="noopener" class="project-link">
-            <i class="fab fa-github"></i> View on GitHub →
-          </a>
-        </div>
-      </div>
-
-      <!-- 7 (Academic Research / Thesis) -->
-      <div id="research" class="project-card featured-wide reveal" style="border: 1px solid var(--accent-color, #3498db); box-shadow: 0 4px 15px rgba(52, 152, 219, 0.15);">
-        <div class="project-img">
-          <img src="images/thumbs/Front_page.png" alt="Sports Analytics Thesis" loading="lazy" />
-          <span class="wip-tag" style="background-color: var(--accent-color, #3498db); color: #fff;">Thesis</span>
-        </div>
-        <div class="project-body">
-          <p class="project-type">Research · Big Data</p>
-          <h3 class="project-title">The Big Data Revolution in Football & Basketball</h3>
-          <p class="project-desc">A comprehensive academic literature review examining the transition from empirical coaching to data-driven decision-making. Deep dive into Optical Tracking (Computer Vision), Wearables (IoT), advanced metrics (xG, xA, Net Ratings, TS%), and real-world case studies (Liverpool FC, Brentford, NBA).</p>
-          <div class="project-tags">
-            <span class="ptag">Big Data</span>
-            <span class="ptag">Sports Analytics</span>
-            <span class="ptag">BI Frameworks</span>
-          </div>
-          <div class="project-links-group" style="display: flex; gap: 15px; margin-top: 15px;">
-            <a href="https://github.com/peri1387/sports-big-data-analytics-research" target="_blank" rel="noopener" class="project-link" style="margin: 0;">
-              <i class="fab fa-github"></i> GitHub Repo →
-            </a>
-                <a href="https://github.com/peri1387/sports-big-data-analytics-research/blob/main/Big_Data_Revolution_in_Sports_Analytics.pdf" target="_blank" rel="noopener" class="project-link" style="margin: 0;">
-              <i class="fas fa-file-pdf"></i> Read PDF →
+          <div class="project-body">
+            <p class="project-type">Excel · Python · Power BI</p>
+            <h3 class="project-title">Betting Store Analysis &amp; Insights</h3>
+            <p class="project-desc">Evaluated a 2.62% five-year commission decline using real agency data, moving from Excel ingestion and Python EDA to an interactive reporting dashboard.</p>
+            <div class="project-tags">
+              <span class="ptag">Pandas</span>
+              <span class="ptag">Matplotlib</span>
+              <span class="ptag">DAX</span>
+            </div>
+            <a href="https://github.com/peri1387/Betting-Store-Analysis-Insights" target="_blank" rel="noopener noreferrer" class="project-link">
+              <i class="fab fa-github"></i> View on GitHub →
             </a>
           </div>
         </div>
-      </div>
 
-    </div>
-  </div>
-</section>
-
-  <!-- ========================================== -->
-    <!---- CONTACT --                               -->
-    <!-- ========================================== -->
-
-<section id="contact">
-  <div class="section-inner">
-    <p class="section-label reveal">// Contact</p>
-    <h2 class="section-title reveal">Let's connect</h2>
-    <p class="section-sub reveal">Open to collaborations, data projects, and opportunities in analytics or software development.</p>
-    <div class="contact-grid">
-
-      <div class="contact-info reveal">
-        <div class="contact-item">
-          <i class="fa fa-map-marker-alt contact-item-icon"></i>
-          <div>
-            <div class="contact-item-label">Location</div>
-            <div class="contact-item-value">Salamina, Athens — Greece</div>
+        <!-- 2 -->
+        <div class="project-card reveal">
+          <div class="project-img">
+            <img src="images/thumbs/sql.jpg" alt="SQL E-commerce Analysis" loading="lazy" />
+          </div>
+          <div class="project-body">
+            <p class="project-type">SQL · Schema &amp; Reporting</p>
+            <h3 class="project-title">E-commerce RDB for Stakeholders</h3>
+            <p class="project-desc">Designed a relational schema in MySQL with JOINS, CTEs, and VIEWS to support reporting and decision-making across five stakeholder roles.</p>
+            <div class="project-tags">
+              <span class="ptag">MySQL</span>
+              <span class="ptag">CTEs</span>
+              <span class="ptag">Views</span>
+            </div>
+            <a href="https://github.com/peri1387/sql-ecommerce-analysis" target="_blank" rel="noopener noreferrer" class="project-link">
+              <i class="fab fa-github"></i> View on GitHub →
+            </a>
           </div>
         </div>
-        <div class="contact-item">
-          <i class="fa fa-phone contact-item-icon"></i>
-          <div>
-            <div class="contact-item-label">Phone</div>
-            <div class="contact-item-value">+30 698 377 0592</div>
+
+        <!-- 3 -->
+        <div class="project-card wip reveal">
+          <div class="project-img">
+            <img src="images/thumbs/csharp.jpg" alt="CSV to SQL Importer" loading="lazy" />
+            <span class="wip-tag">WIP</span>
+          </div>
+          <div class="project-body">
+            <p class="project-type">C# · .NET 8 Console App</p>
+            <h3 class="project-title">High-Performance C# ETL Data Importer</h3>
+            <p class="project-desc">Console ETL utility built with .NET 8 to stream flat CSV datasets into SQL Server using bulk-load patterns.</p>
+            <div class="project-tags">
+              <span class="ptag">SqlBulkCopy</span>
+              <span class="ptag">TRUNCATE TABLE</span>
+              <span class="ptag">CsvHelper</span>
+            </div>
+            <a href="https://github.com/peri1387/CsvToSqlImporter" target="_blank" rel="noopener noreferrer" class="project-link">
+              <i class="fab fa-github"></i> View on GitHub →
+            </a>
           </div>
         </div>
-        <a href="mailto:periandrianos@gmail.com" class="contact-item">
-          <i class="fa fa-envelope contact-item-icon"></i>
-          <div>
-            <div class="contact-item-label">Email</div>
-            <div class="contact-item-value">periandrianos@gmail.com</div>
-          </div>
-        </a>
-      </div>
 
-      <div class="social-links reveal">
-        <a href="https://github.com/peri1387" target="_blank" rel="noopener" class="social-link">
-          <i class="fab fa-github gh"></i>
-          <div>
-            <div class="contact-item-label">GitHub</div>
-            <div class="contact-item-value">github.com/peri1387</div>
+        <!-- 4 -->
+        <div class="project-card reveal">
+          <div class="project-img">
+            <img src="images/thumbs/stock_market.jpg" alt="Python Stock Market Simulator" loading="lazy" />
           </div>
-          <span class="arrow">→</span>
-        </a>
-        <a href="https://www.linkedin.com/in/periklis-andrianos" target="_blank" rel="noopener" class="social-link">
-          <i class="fab fa-linkedin li"></i>
-          <div>
-            <div class="contact-item-label">LinkedIn</div>
-            <div class="contact-item-value">Periklis Andrianos</div>
+          <div class="project-body">
+            <p class="project-type">Python · Data · Visualization</p>
+            <h3 class="project-title">Stock Market Simulator</h3>
+            <p class="project-desc">Portfolio simulator with GUI and logging built around concepts explored during Stanford's Code in Place program.</p>
+            <div class="project-tags">
+              <span class="ptag">Data Logging</span>
+              <span class="ptag">Tkinter</span>
+              <span class="ptag">Matplotlib</span>
+            </div>
+            <a href="https://github.com/peri1387/stock-market-simulator" target="_blank" rel="noopener noreferrer" class="project-link">
+              <i class="fab fa-github"></i> View on GitHub →
+            </a>
           </div>
-          <span class="arrow">→</span>
-        </a>
-        <a href="https://www.kaggle.com/periklisandrianos" target="_blank" rel="noopener" class="social-link">
-          <i class="fab fa-kaggle kg"></i>
-          <div>
-            <div class="contact-item-label">Kaggle</div>
-            <div class="contact-item-value">periklisandrianos</div>
-          </div>
-          <span class="arrow">→</span>
-        </a>
-      </div>
+        </div>
 
+        <!-- 5 -->
+        <div class="project-card reveal">
+          <div class="project-img">
+            <img src="images/thumbs/excel.webp" alt="Excel E-Commerce Dashboard" loading="lazy" />
+          </div>
+          <div class="project-body">
+            <p class="project-type">MS Excel · EDA · Dashboard</p>
+            <h3 class="project-title">E-Commerce Dashboard</h3>
+            <p class="project-desc">Interactive Excel workbook with pivot tables, dynamic charts, and slicers for tracking e-commerce KPIs.</p>
+            <div class="project-tags">
+              <span class="ptag">Excel</span>
+              <span class="ptag">Pivot Tables</span>
+              <span class="ptag">Slicers</span>
+            </div>
+            <a href="https://github.com/peri1387/ecommerce-analysis-excel" target="_blank" rel="noopener noreferrer" class="project-link">
+              <i class="fab fa-github"></i> View on GitHub →
+            </a>
+          </div>
+        </div>
+
+        <!-- 6 -->
+        <div class="project-card reveal">
+          <div class="project-img">
+            <img src="images/thumbs/r.jpg" alt="R Project" loading="lazy" />
+          </div>
+          <div class="project-body">
+            <p class="project-type">R · Analytics</p>
+            <h3 class="project-title">Sales Data Analysis in R</h3>
+            <p class="project-desc">Multi-product sales analysis covering data cleaning, missing-value handling, and exploratory reporting in R.</p>
+            <div class="project-tags">
+              <span class="ptag">R</span>
+              <span class="ptag">dplyr</span>
+              <span class="ptag">ggplot2</span>
+            </div>
+            <a href="https://github.com/peri1387/sales-data-analysis-r" target="_blank" rel="noopener noreferrer" class="project-link">
+              <i class="fab fa-github"></i> View on GitHub →
+            </a>
+          </div>
+        </div>
+
+        <!-- 7 (Academic Research / Thesis) -->
+        <div id="research" class="project-card featured-wide reveal" style="border: 1px solid var(--accent-d);">
+          <div class="project-img">
+            <img src="images/thumbs/Front_page.png" alt="Sports Analytics Thesis" loading="lazy" />
+            <span class="wip-tag" style="background-color: var(--blue); color: #fff;">Thesis</span>
+          </div>
+          <div class="project-body">
+            <p class="project-type">Research · Big Data</p>
+            <h3 class="project-title">The Big Data Revolution in Football &amp; Basketball</h3>
+            <p class="project-desc">Literature review on optical tracking, wearables, expected/efficiency metrics (xG, TS%, Net Ratings), and analytics adoption in modern sports.</p>
+            <div class="project-tags">
+              <span class="ptag">Big Data</span>
+              <span class="ptag">Sports Analytics</span>
+              <span class="ptag">BI Frameworks</span>
+            </div>
+            <div class="project-links-group" style="display: flex; gap: 15px; margin-top: 15px;">
+              <a href="https://github.com/peri1387/sports-big-data-analytics-research" target="_blank" rel="noopener noreferrer" class="project-link" style="margin: 0;">
+                <i class="fab fa-github"></i> GitHub Repo →
+              </a>
+              <a href="https://github.com/peri1387/sports-big-data-analytics-research/blob/main/Big_Data_Revolution_in_Sports_Analytics.pdf" target="_blank" rel="noopener noreferrer" class="project-link" style="margin: 0;">
+                <i class="fas fa-file-pdf"></i> Read PDF →
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- ========================================== -->
-    <!--  FOOTER   ---                             -->
-    <!-- ========================================== -->
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-inner">
+      <p class="section-label reveal">// Contact</p>
+      <h2 class="section-title reveal">Let's connect</h2>
+      <p class="section-sub reveal">Open to analytics conversations, collaborations, and BI/data opportunities.</p>
+      <div class="contact-grid">
 
-<footer>
-  <span>© 2026 <b>Periklis Andrianos</b> — Data Analytics Portfolio</span>
-  <span>Hosted on <b>GitHub Pages</b></span>
-</footer>
+        <div class="contact-info reveal">
+          <div class="contact-item">
+            <i class="fa fa-map-marker-alt contact-item-icon"></i>
+            <div>
+              <div class="contact-item-label">Location</div>
+              <div class="contact-item-value">Salamina, Athens — Greece</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fa fa-phone contact-item-icon"></i>
+            <div>
+              <div class="contact-item-label">Phone</div>
+              <div class="contact-item-value">+30 698 377 0592</div>
+            </div>
+          </div>
+          <a href="mailto:periandrianos@gmail.com" class="contact-item">
+            <i class="fa fa-envelope contact-item-icon"></i>
+            <div>
+              <div class="contact-item-label">Email</div>
+              <div class="contact-item-value">periandrianos@gmail.com</div>
+            </div>
+          </a>
+        </div>
 
-<script>
-  // Mobile nav toggle
-  const toggle = document.getElementById('navToggle');
-  const navLinks = document.getElementById('navLinks');
-  toggle.addEventListener('click', () => navLinks.classList.toggle('open'));
-  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+        <div class="social-links reveal">
+          <a href="https://github.com/peri1387" target="_blank" rel="noopener noreferrer" class="social-link">
+            <i class="fab fa-github gh"></i>
+            <div>
+              <div class="contact-item-label">GitHub</div>
+              <div class="contact-item-value">github.com/peri1387</div>
+            </div>
+            <span class="arrow">→</span>
+          </a>
+          <a href="https://www.linkedin.com/in/periklis-andrianos" target="_blank" rel="noopener noreferrer" class="social-link">
+            <i class="fab fa-linkedin li"></i>
+            <div>
+              <div class="contact-item-label">LinkedIn</div>
+              <div class="contact-item-value">Periklis Andrianos</div>
+            </div>
+            <span class="arrow">→</span>
+          </a>
+          <a href="https://www.kaggle.com/periklisandrianos" target="_blank" rel="noopener noreferrer" class="social-link">
+            <i class="fab fa-kaggle kg"></i>
+            <div>
+              <div class="contact-item-label">Kaggle</div>
+              <div class="contact-item-value">periklisandrianos</div>
+            </div>
+            <span class="arrow">→</span>
+          </a>
+        </div>
 
-  // Scroll reveal
-  const reveals = document.querySelectorAll('.reveal');
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(e => {
-      if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }
-    });
-  }, { threshold: 0.12 });
-  reveals.forEach(r => observer.observe(r));
+      </div>
+    </div>
+  </section>
 
-  // Skill bar animation
-  const barObserver = new IntersectionObserver((entries) => {
-    entries.forEach(e => {
-      if (e.isIntersecting) {
-        e.target.querySelectorAll('.bar-fill').forEach(bar => {
-          bar.style.transform = `scaleX(${bar.style.getPropertyValue('--w') || 1})`;
-          bar.classList.add('animated');
-        });
-        barObserver.unobserve(e.target);
-      }
-    });
-  }, { threshold: 0.3 });
-  document.querySelectorAll('.skill-group').forEach(g => barObserver.observe(g));
-</script>
+  <!-- FOOTER -->
+  <footer>
+    <span>© 2027 <b>Periklis Andrianos</b> — BI &amp; Analytics Portfolio</span>
+    <span>Hosted on <b>GitHub Pages</b></span>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('navToggle');
+    const navLinks = document.getElementById('navLinks');
+    toggle.addEventListener('click', () => navLinks.classList.toggle('open'));
+    navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+
+    const reveals = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }
+      });
+    }, { threshold: 0.12 });
+    reveals.forEach(r => observer.observe(r));
+
+    const barObserver = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.querySelectorAll('.bar-fill').forEach(bar => {
+            bar.style.transform = `scaleX(${bar.style.getPropertyValue('--w') || 1})`;
+            bar.classList.add('animated');
+          });
+          barObserver.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.3 });
+    document.querySelectorAll('.skill-group').forEach(g => barObserver.observe(g));
+  </script>
 
 </body>
 </html>
